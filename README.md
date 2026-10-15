@@ -10,7 +10,7 @@ Currently studying at 42 Paris, aiming to specialze myself in low-level developm
 |---|---|
 | [webserv](https://github.com/Biny17/webserv) | HTTP/1.1 server written from scratch in C++ — handles concurrent connections, CGI, and static file serving |
 | [libasm](https://github.com/Snak00s/libasm) | Re-implementation of standard C library functions in x86-64 Assembly |
-| [nm](https://github.com/Snak00s/nm) | Recreation of the `nm` Unix utility — parses ELF binary symbols *(ongoing)* |
+| [nm](https://github.com/Snak00s/nm) | Recreation of the `nm` Unix utility — parses ELF binary symbols |
 
 ### Security
 | Project | Description |
@@ -28,6 +28,7 @@ Currently studying at 42 Paris, aiming to specialze myself in low-level developm
 | Project | Description |
 |---|---|
 | [ft_linear_regression](https://github.com/Snak00s/ft_linear_regression) | Creation of an linear regression model using gradient descent |
+| [multilayer-perceptron](https://github.com/Snak00s/multilayer-perceptron) | Creation of an MLP model from scratch using feedforward and backpropagation cycle *(ongoing)*|
 
 ### Collaborative
 | Project | Description |
@@ -48,5 +49,4 @@ Currently studying at 42 Paris, aiming to specialze myself in low-level developm
 
 ## Contact
 
-[GitHub](https://github.com/Snak00s)
 [LinkedIn](www.linkedin.com/in/tom-pinton-492761221)
