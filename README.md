@@ -16,6 +16,7 @@ Currently studying at 42 Paris, aiming to specialze myself in low-level developm
 | Project | Description |
 |---|---|
 | [ft_ssl_md5](https://github.com/Snak00s/ft_ssl_md5) | Implementation of cryptographic hash functions (**md5**, **sha256** and **whirlpool**) — made for easy implementation of newer functions |
+| [snow-crash](https://github.com/Snak00s/snow-crash) | CTF looking project with levels to solve |
 
 ### Unix & Shell
 | Project | Description |
