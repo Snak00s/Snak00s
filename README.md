@@ -29,7 +29,8 @@ Currently studying at 42 Paris, aiming to specialze myself in low-level developm
 | Project | Description |
 |---|---|
 | [ft_linear_regression](https://github.com/Snak00s/ft_linear_regression) | Creation of an linear regression model using gradient descent |
-| [multilayer-perceptron](https://github.com/Snak00s/multilayer-perceptron) | Creation of an MLP model from scratch using feedforward and backpropagation cycle *(ongoing)*|
+| [multilayer-perceptron](https://github.com/Snak00s/multilayer-perceptron) | Creation of an MLP model from scratch using feedforward and backpropagation cycle |
+| [Learn2Slither](https://github.com/Snak00s/Learn2Slither) | Reinforcement learning project about an agent learning to play Snake *(ongoing)*|
 
 ### Collaborative
 | Project | Description |
