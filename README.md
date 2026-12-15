@@ -45,7 +45,7 @@ Currently studying at 42 Paris, aiming to specialze myself in low-level developm
 **Languages** — C, C++, Python, x86-64 Assembly, Bash  
 **Systems** — Linux, POSIX, ELF, sockets, processes, signals
 **Tools** — Docker, Git, Makefile, GDB
-**Web** — HTTP, CGI, REST (ft_transcendence)
+**Web** — HTTP, CGI, REST (DungeonNoDragon)
 
 ---
 
